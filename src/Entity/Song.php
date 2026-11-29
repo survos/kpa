@@ -87,10 +87,10 @@ class Song implements RouteParametersInterface, \Stringable
     #[Field(searchable: true, visible: false, order: 80)]
     public ?string $description = null;
 
-    #[ORM\Column(type: 'date', nullable: true)]
+    #[ORM\Column(type: Types::DATE_IMMUTABLE, nullable: true)]
     #[Groups(['song.read', 'song.csv', 'searchable'])]
     #[Field(sortable: true, filterable: true, widget: Widget::Date, visible: false, order: 70, format: 'date')]
-    public ?\DateTimeInterface $date = null;
+    public ?\DateTimeImmutable $date = null;
 
     #[ORM\Column(type: 'integer', nullable: true)]
     #[Groups(['song.facet', 'song.read', 'song.csv', 'video.read', 'searchable'])]

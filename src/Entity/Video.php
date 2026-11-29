@@ -10,6 +10,7 @@ use ApiPlatform\Metadata\QueryParameter;
 use ApiPlatform\Metadata\Get;
 use ApiPlatform\Metadata\GetCollection;
 use App\Repository\VideoRepository;
+use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Survos\ApiGridBundle\Api\Filter\MultiFieldSearchFilter;
 use Survos\CoreBundle\Entity\RouteParametersInterface;
@@ -76,13 +77,13 @@ class Video implements RouteParametersInterface, \Stringable
     #[Groups(['video.read'])]
     #[Field(searchable: true, visible: false, order: 50)]
     public ?string $description=null;
-    #[ORM\Column(type: 'date', nullable: true)]
+    #[ORM\Column(type: Types::DATE_IMMUTABLE, nullable: true)]
     #[Groups(['video.read'])]
     #[Field(sortable: true, filterable: true, widget: Widget::Date, visible: false, order: 40, format: 'date')]
-    public ?\DateTimeInterface $date {
+    public ?\DateTimeImmutable $date {
         set {
             if (is_string($value)) {
-                $value = new \DateTime($value);
+                $value = new \DateTimeImmutable($value);
             }
             $this->date = $value;
             $this->year = $value?->format('Y') ? (int)$value->format('Y') : null;

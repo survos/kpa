@@ -274,7 +274,7 @@ final class IngestChoDirCommand
         if (!empty($metadata['date']) && is_string($metadata['date'])) {
             try {
                 // Song.date is a DateType column → must be \DateTime, not \DateTimeImmutable
-                $song->date = new \DateTime($metadata['date']);
+                $song->date = new \DateTimeImmutable($metadata['date']);
                 if ($song->year === null) {
                     $song->year = (int) $song->date->format('Y');
                 }

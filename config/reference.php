@@ -4046,7 +4046,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     provider?: scalar|Param|null, // Default: "ollama"
  *     document_prefix?: scalar|Param|null, // Default: "search_document: "
  *     query_prefix?: scalar|Param|null, // Default: "search_query: "
- *     api_key?: scalar|Param|null, // Default: "%env(default::OPENAI_API_KEY)%"
+ *     api_key?: scalar|Param|null, // Default: "%env(string:default::OPENAI_API_KEY)%"
  *     model?: scalar|Param|null, // Default: "nomic-embed-text:v1.5"
  *     revision?: scalar|Param|null, // Default: "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
  *     dimensions?: int|Param, // Default: 768

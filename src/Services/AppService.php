@@ -410,7 +410,7 @@ class AppService
                 $video->rawData = $raw;
 
                 if ($snippet->publishedAt) {
-                    $video->date = new \DateTime($snippet->publishedAt);
+                    $video->date = new \DateTimeImmutable($snippet->publishedAt);
                 }
                 array_push($videos, $video);
             }

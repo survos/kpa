@@ -20486,7 +20486,7 @@
                     },
                     "api_key": {
                         "$ref": "#/$defs/types/scalar",
-                        "default": "%env(default::OPENAI_API_KEY)%"
+                        "default": "%env(string:default::OPENAI_API_KEY)%"
                     },
                     "model": {
                         "$ref": "#/$defs/types/scalar",

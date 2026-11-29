@@ -2,44 +2,40 @@
 
 namespace App\Api\Filter;
 
-use ApiPlatform\Doctrine\Orm\Filter\AbstractFilter;
+use ApiPlatform\Doctrine\Orm\Filter\FilterInterface;
 use ApiPlatform\Doctrine\Orm\Util\QueryNameGeneratorInterface;
-use ApiPlatform\Metadata\FilterInterface;
+use ApiPlatform\Metadata\BackwardCompatibleFilterDescriptionTrait;
 use ApiPlatform\Metadata\Operation;
+use ApiPlatform\State\ParameterNotFound;
 use Doctrine\ORM\QueryBuilder;
-use Doctrine\Persistence\ManagerRegistry;
-use Psr\Log\LoggerInterface;
-use Symfony\Component\Serializer\NameConverter\NameConverterInterface;
 
-class FacetsFieldSearchFilter extends AbstractFilter implements FilterInterface
+/**
+ * `facet_filter[]=<field>,<op>,<v1|v2|...>`: one WHERE IN per selected facet.
+ * An empty value list matches NULL. Used through #[QueryParameter(key: 'facet_filter', filter: 'kpa.<entity>.facets')].
+ */
+final class FacetsFieldSearchFilter implements FilterInterface
 {
-    public function __construct(
-        ManagerRegistry $managerRegistry,
-        ?LoggerInterface $logger = null,
-        ?array $properties = null,
-        ?NameConverterInterface $nameConverter = null,
-        private string $searchParameterName = 'facet_filter',
-    ) {
-        parent::__construct($managerRegistry, $logger, $properties, $nameConverter);
+    use BackwardCompatibleFilterDescriptionTrait;
+
+    /**
+     * @param array<string, mixed>|null $properties the facet fields this filter accepts
+     */
+    public function __construct(private readonly ?array $properties = null)
+    {
     }
 
-    protected function filterProperty(
-        string $property,
-        $value,
-        QueryBuilder $queryBuilder,
-        QueryNameGeneratorInterface $queryNameGenerator,
-        string $resourceClass,
-        ?Operation $operation = null,
-        array $context = []
-    ): void {
-        if ($value === null || $property !== $this->searchParameterName) {
+    public function apply(QueryBuilder $queryBuilder, QueryNameGeneratorInterface $queryNameGenerator, string $resourceClass, ?Operation $operation = null, array $context = []): void
+    {
+        $parameter = $context['parameter'] ?? null;
+        $value = $parameter?->getValue();
+        if ($value === null || $value instanceof ParameterNotFound) {
             return;
         }
 
-        $allowed = array_keys($this->getProperties() ?? []);
+        $allowed = $parameter->getProperties() ?? array_keys($this->properties ?? []);
 
-        foreach ((array)$value as $filter) {
-            $parts = explode(',', (string)$filter, 3);
+        foreach ((array) $value as $filter) {
+            $parts = explode(',', (string) $filter, 3);
             if (count($parts) < 3) {
                 continue;
             }
@@ -49,17 +45,16 @@ class FacetsFieldSearchFilter extends AbstractFilter implements FilterInterface
                 continue;
             }
 
-            $values = strlen($rawValues) ? array_values(array_filter(explode('|', $rawValues), static fn(string $v): bool => $v !== '')) : [null];
+            $values = strlen($rawValues) ? array_values(array_filter(explode('|', $rawValues), static fn (string $v): bool => $v !== '')) : [null];
             $this->addWhereIn($queryBuilder, $queryNameGenerator, $field, $values);
         }
     }
 
-    private function addWhereIn(
-        QueryBuilder $queryBuilder,
-        QueryNameGeneratorInterface $queryNameGenerator,
-        string $field,
-        array $values,
-    ): void {
+    /**
+     * @param list<string|null> $values
+     */
+    private function addWhereIn(QueryBuilder $queryBuilder, QueryNameGeneratorInterface $queryNameGenerator, string $field, array $values): void
+    {
         $alias = $queryBuilder->getRootAliases()[0];
 
         if ($values === [null]) {
@@ -72,25 +67,5 @@ class FacetsFieldSearchFilter extends AbstractFilter implements FilterInterface
         $queryBuilder
             ->andWhere(sprintf('%s.%s IN (:%s)', $alias, $field, $parameterName))
             ->setParameter($parameterName, $values);
-    }
-
-    public function getDescription(string $resourceClass): array
-    {
-        $props = $this->getProperties();
-        if ($props === null) {
-            throw new \InvalidArgumentException('Properties must be specified');
-        }
-
-        return [
-            $this->searchParameterName => [
-                'property' => implode(', ', array_keys($props)),
-                'type' => 'string',
-                'is_collection' => true,
-                'required' => false,
-                'openapi' => [
-                    'description' => 'Filter by facet selections',
-                ],
-            ],
-        ];
     }
 }
