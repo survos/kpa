@@ -14,6 +14,7 @@ use Survos\FieldBundle\Attribute\RouteMeta;
 use Survos\FieldBundle\Enum\Audience;
 use Survos\FieldBundle\Enum\Purpose;
 use Symfony\Bridge\Twig\Attribute\Template;
+use Symfony\Bridge\Doctrine\Attribute\MapEntity;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -39,7 +40,7 @@ class SongController extends AbstractController
         priority: 0.7
     )]
     public function show(
-        Song $song,
+        #[MapEntity(mapping: ['songId' => 'id'])] Song $song,
         AudioRepository $audioRepository,
         EntityManagerInterface $entityManager,
         Request $request,

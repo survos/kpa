@@ -8,6 +8,7 @@ use Survos\FieldBundle\Attribute\ControllerMeta;
 use Survos\FieldBundle\Attribute\RouteMeta;
 use Survos\FieldBundle\Enum\Audience;
 use Survos\FieldBundle\Enum\Purpose;
+use Symfony\Bridge\Doctrine\Attribute\MapEntity;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
@@ -61,7 +62,7 @@ class VideoController extends AbstractController
         changefreq: 'monthly',
         priority: 0.7
     )]
-    public function show(Video $video) : Response
+    public function show(#[MapEntity(mapping: ['videoId' => 'youtubeId'])] Video $video): Response
     {
         return $this->render('video/show.html.twig', [
             'video' => $video,

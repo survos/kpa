@@ -12,7 +12,7 @@ use App\Workflow\SongWFDefinition;
 use Doctrine\Common\Collections\ArrayCollection;
 use Doctrine\Common\Collections\Collection;
 use Doctrine\ORM\Mapping as ORM;
-use Survos\CoreBundle\Entity\RouteParametersInterface;
+use Survos\FieldBundle\Entity\RouteParametersInterface;
 use App\Api\Filter\SortFilter;
 
 use ApiPlatform\Metadata\ApiResource;
