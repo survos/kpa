@@ -5660,16 +5660,16 @@
         },
         {
             "name": "php-http/discovery",
-            "version": "1.20.0",
+            "version": "1.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/discovery.git",
-                "reference": "82fe4c73ef3363caed49ff8dd1539ba06044910d"
+                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/discovery/zipball/82fe4c73ef3363caed49ff8dd1539ba06044910d",
-                "reference": "82fe4c73ef3363caed49ff8dd1539ba06044910d",
+                "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
                 "shasum": ""
             },
             "require": {
@@ -5689,12 +5689,11 @@
             },
             "require-dev": {
                 "composer/composer": "^1.0.2|^2.0",
-                "graham-campbell/phpspec-skip-example-extension": "^5.0",
                 "php-http/httplug": "^1.0 || ^2.0",
                 "php-http/message-factory": "^1.0",
-                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3",
+                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3 || ^8.0",
                 "sebastian/comparator": "^3.0.5 || ^4.0.8",
-                "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1"
+                "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1 || ^8.0"
             },
             "type": "composer-plugin",
             "extra": {
@@ -5733,10 +5732,10 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/discovery/issues",
-                "source": "https://github.com/php-http/discovery/tree/1.20.0"
+                "source": "https://github.com/php-http/discovery/tree/1.21.0"
             },
-            "time": "2024-10-02T11:20:13+00:00",
-            "published-time": "2024-10-02T11:21:00+00:00"
+            "time": "2026-11-29T13:21:59+00:00",
+            "published-time": "2026-11-29T13:22:22+00:00"
         },
         {
             "name": "php-http/httplug",
@@ -7813,16 +7812,16 @@
         },
         {
             "name": "survos/ai-embed-bundle",
-            "version": "2.45.85",
+            "version": "2.46.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/ai-embed-bundle.git",
-                "reference": "e4d64d6d5aa0c433fd2e89eff24d5b8fee83e0e9"
+                "reference": "219a4130d2f531f46ef8ee4dca8eab75121b42a0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/ai-embed-bundle/zipball/e4d64d6d5aa0c433fd2e89eff24d5b8fee83e0e9",
-                "reference": "e4d64d6d5aa0c433fd2e89eff24d5b8fee83e0e9",
+                "url": "https://api.github.com/repos/survos/ai-embed-bundle/zipball/219a4130d2f531f46ef8ee4dca8eab75121b42a0",
+                "reference": "219a4130d2f531f46ef8ee4dca8eab75121b42a0",
                 "shasum": ""
             },
             "require": {
@@ -7870,7 +7869,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/ai-embed-bundle/issues",
-                "source": "https://github.com/survos/ai-embed-bundle/tree/2.45.85"
+                "source": "https://github.com/survos/ai-embed-bundle/tree/2.46.1"
             },
             "funding": [
                 {
@@ -7878,8 +7877,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-22T14:06:34+00:00",
-            "published-time": "2026-11-22T14:07:07+00:00"
+            "time": "2026-11-28T15:57:43+00:00",
+            "published-time": "2026-11-28T15:57:47+00:00"
         },
         {
             "name": "survos/api-grid-bundle",
@@ -9105,16 +9104,16 @@
         },
         {
             "name": "survos/import-bundle",
-            "version": "2.45.66",
+            "version": "2.46.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/import-bundle.git",
-                "reference": "a4cbbc6a08933fa847a8c8eed78578175ddc4ca7"
+                "reference": "a81935ece77175cf1d553e5329053dceeab30b94"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/import-bundle/zipball/a4cbbc6a08933fa847a8c8eed78578175ddc4ca7",
-                "reference": "a4cbbc6a08933fa847a8c8eed78578175ddc4ca7",
+                "url": "https://api.github.com/repos/survos/import-bundle/zipball/a81935ece77175cf1d553e5329053dceeab30b94",
+                "reference": "a81935ece77175cf1d553e5329053dceeab30b94",
                 "shasum": ""
             },
             "require": {
@@ -9171,7 +9170,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/import-bundle/issues",
-                "source": "https://github.com/survos/import-bundle/tree/2.45.66"
+                "source": "https://github.com/survos/import-bundle/tree/2.46.7"
             },
             "funding": [
                 {
@@ -9179,8 +9178,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-19T11:08:31+00:00",
-            "published-time": "2026-11-19T11:15:39+00:00"
+            "time": "2026-11-29T13:56:53+00:00",
+            "published-time": "2026-11-29T13:56:58+00:00"
         },
         {
             "name": "survos/js-twig-bundle",
@@ -20734,16 +20733,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -20785,10 +20784,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00",
-            "published-time": "2026-09-13T18:53:16+00:00"
+            "time": "2026-11-28T17:47:43+00:00",
+            "published-time": "2026-11-28T17:48:41+00:00"
         },
         {
             "name": "phar-io/manifest",
