@@ -27,6 +27,17 @@ Production uses the published bundle versions pinned in `composer.lock`; local s
 
 The homepage links to `/admin`. Anonymous visitors are redirected to `/login`; access requires `ROLE_ADMIN`. The dashboard currently exposes Songs and Files.
 
+## Local diagnostics
+
+Use Symfony Mate to inspect the local CLI runtime and discover available diagnostics:
+
+```bash
+vendor/bin/mate tools:list
+vendor/bin/mate tools:call server-info --format=json
+```
+
+See [AI Mate agent instructions](mate/AGENT_INSTRUCTIONS.md) for the other diagnostics and how to call them.
+
 ## Temporary CSV recovery
 
 The current local catalog was recovered from `~/Downloads/kpa-export.csv` on November 8, 2026: **2,324 songs, 783 with lyrics**. This is a temporary production export, not the authoritative GMU archive.
