@@ -4046,11 +4046,28 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     provider?: scalar|Param|null, // Default: "ollama"
  *     document_prefix?: scalar|Param|null, // Default: "search_document: "
  *     query_prefix?: scalar|Param|null, // Default: "search_query: "
+ *     gemini_api_key?: scalar|Param|null, // Default: "%env(string:default::GEMINI_API_KEY)%"
  *     api_key?: scalar|Param|null, // Default: "%env(string:default::OPENAI_API_KEY)%"
  *     model?: scalar|Param|null, // Default: "nomic-embed-text:v1.5"
  *     revision?: scalar|Param|null, // Default: "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
  *     dimensions?: int|Param, // Default: 768
  *     url?: scalar|Param|null, // Default: "http://localhost:11434"
+ *     foreground?: bool|Param, // Let ai:embed:consume call a hosted provider directly instead of batch jobs. // Default: false
+ *     vector_type?: "DOUBLE"|"FLOAT"|Param, // Element type for new vector tables; FLOAT halves storage at float32 precision. // Default: "DOUBLE"
+ *     memory_limit?: scalar|Param|null, // DuckDB memory_limit for the cache, e.g. 512MB. // Default: null
+ *     profiles?: array<string, array{ // Default: []
+ *         provider?: "ollama"|"openai"|"gemini"|Param,
+ *         model?: scalar|Param|null,
+ *         revision?: scalar|Param|null,
+ *         dimensions?: int|Param,
+ *         document_prefix?: scalar|Param|null, // Default: ""
+ *         query_prefix?: scalar|Param|null, // Default: ""
+ *         url?: scalar|Param|null, // Default: "http://localhost:11434"
+ *         cache_path?: scalar|Param|null, // Default: null
+ *         foreground?: bool|Param, // Default: false
+ *         vector_type?: "DOUBLE"|"FLOAT"|Param, // Default: "FLOAT"
+ *         memory_limit?: scalar|Param|null, // Default: null
+ *     }>,
  * }
  * @psalm-type SurvosAiChatConfig = array{
  *     routes_enabled?: bool|Param, // Set false to manage this bundle's routes manually in your app. Bundles exposing sensitive routes (e.g. running console commands) should default this off. // Default: true

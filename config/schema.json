@@ -20484,6 +20484,10 @@
                         "$ref": "#/$defs/types/scalar",
                         "default": "search_query: "
                     },
+                    "gemini_api_key": {
+                        "$ref": "#/$defs/types/scalar",
+                        "default": "%env(string:default::GEMINI_API_KEY)%"
+                    },
                     "api_key": {
                         "$ref": "#/$defs/types/scalar",
                         "default": "%env(string:default::OPENAI_API_KEY)%"
@@ -20504,6 +20508,103 @@
                     "url": {
                         "$ref": "#/$defs/types/scalar",
                         "default": "http://localhost:11434"
+                    },
+                    "foreground": {
+                        "$ref": "#/$defs/types/boolean",
+                        "default": false,
+                        "description": "Let ai:embed:consume call a hosted provider directly instead of batch jobs."
+                    },
+                    "vector_type": {
+                        "anyOf": [
+                            {
+                                "enum": [
+                                    "DOUBLE",
+                                    "FLOAT"
+                                ]
+                            },
+                            {
+                                "$ref": "#/$defs/types/param"
+                            }
+                        ],
+                        "default": "DOUBLE",
+                        "description": "Element type for new vector tables; FLOAT halves storage at float32 precision."
+                    },
+                    "memory_limit": {
+                        "$ref": "#/$defs/types/scalar",
+                        "default": null,
+                        "description": "DuckDB memory_limit for the cache, e.g. 512MB."
+                    },
+                    "profiles": {
+                        "$ref": "#/$defs/types/object_null",
+                        "additionalProperties": {
+                            "$ref": "#/$defs/types/object_null",
+                            "properties": {
+                                "provider": {
+                                    "anyOf": [
+                                        {
+                                            "enum": [
+                                                "ollama",
+                                                "openai",
+                                                "gemini"
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "#/$defs/types/param"
+                                        }
+                                    ]
+                                },
+                                "model": {
+                                    "$ref": "#/$defs/types/scalar"
+                                },
+                                "revision": {
+                                    "$ref": "#/$defs/types/scalar"
+                                },
+                                "dimensions": {
+                                    "$ref": "#/$defs/types/integer",
+                                    "minimum": 1
+                                },
+                                "document_prefix": {
+                                    "$ref": "#/$defs/types/scalar",
+                                    "default": ""
+                                },
+                                "query_prefix": {
+                                    "$ref": "#/$defs/types/scalar",
+                                    "default": ""
+                                },
+                                "url": {
+                                    "$ref": "#/$defs/types/scalar",
+                                    "default": "http://localhost:11434"
+                                },
+                                "cache_path": {
+                                    "$ref": "#/$defs/types/scalar",
+                                    "default": null
+                                },
+                                "foreground": {
+                                    "$ref": "#/$defs/types/boolean",
+                                    "default": false
+                                },
+                                "vector_type": {
+                                    "anyOf": [
+                                        {
+                                            "enum": [
+                                                "DOUBLE",
+                                                "FLOAT"
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "#/$defs/types/param"
+                                        }
+                                    ],
+                                    "default": "FLOAT"
+                                },
+                                "memory_limit": {
+                                    "$ref": "#/$defs/types/scalar",
+                                    "default": null
+                                }
+                            },
+                            "additionalProperties": false
+                        },
+                        "description": "Further named profiles, autowired as EmbeddingService $<name>Embeddings. Without cache_path they share the root cache file and its writer lock."
                     }
                 },
                 "additionalProperties": false

@@ -92,6 +92,10 @@
             "conditional-fields": {
                 "enabled": true,
                 "fetch": "lazy"
+            },
+            "init": {
+                "enabled": true,
+                "fetch": "lazy"
             }
         },
         "@survos/tree-bundle": {

@@ -2633,16 +2633,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.0",
+            "version": "8.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8"
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ba6574fd975ab16f87dc356729a36777c03851e8",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
                 "shasum": ""
             },
             "require": {
@@ -2740,7 +2740,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
             },
             "funding": [
                 {
@@ -2756,8 +2756,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:48:13+00:00",
-            "published-time": "2026-11-22T16:50:37+00:00"
+            "time": "2026-12-01T23:28:28+00:00",
+            "published-time": "2026-12-01T23:29:44+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -3426,16 +3426,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.10",
+            "version": "2.10.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0"
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3e956235b26ea34ea721a302e27eae9a32cb9ef0",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
                 "shasum": ""
             },
             "require": {
@@ -3529,8 +3529,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-26T14:08:53+00:00",
-            "published-time": "2026-11-26T14:12:37+00:00"
+            "time": "2026-12-01T12:13:14+00:00",
+            "published-time": "2026-12-01T12:13:25+00:00"
         },
         {
             "name": "league/config",
@@ -6363,16 +6363,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.5.1",
+            "version": "2.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e"
+                "reference": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/839c252522bb9d2be16ce89d99487d2a75eadc8e",
-                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/516c0ce982f41343e4bb18dd6aa503a2d1fa72d0",
+                "reference": "516c0ce982f41343e4bb18dd6aa503a2d1fa72d0",
                 "shasum": ""
             },
             "require": {
@@ -6404,10 +6404,10 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.5.1"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.0"
             },
-            "time": "2026-11-28T13:46:42+00:00",
-            "published-time": "2026-11-28T13:47:37+00:00"
+            "time": "2026-12-01T16:31:50+00:00",
+            "published-time": "2026-12-01T16:33:19+00:00"
         },
         {
             "name": "psr/cache",
@@ -7654,16 +7654,16 @@
         },
         {
             "name": "survos/ai-batch-bundle",
-            "version": "2.45.71",
+            "version": "2.46.12",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/ai-batch-bundle.git",
-                "reference": "99ca6de0ef1b7a73a110f59c4a20049ad205f654"
+                "reference": "f1c3f9095dc3f85a904c72881ad00e7914ef2b6d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/ai-batch-bundle/zipball/99ca6de0ef1b7a73a110f59c4a20049ad205f654",
-                "reference": "99ca6de0ef1b7a73a110f59c4a20049ad205f654",
+                "url": "https://api.github.com/repos/survos/ai-batch-bundle/zipball/f1c3f9095dc3f85a904c72881ad00e7914ef2b6d",
+                "reference": "f1c3f9095dc3f85a904c72881ad00e7914ef2b6d",
                 "shasum": ""
             },
             "require": {
@@ -7687,6 +7687,7 @@
             },
             "suggest": {
                 "doctrine/orm": "For persisting AiBatch entities",
+                "survos/lecto-php": "Lecto translation (v2) as a batch provider: LectoBatchClient, provider \"lecto\".",
                 "symfony/ai-agent": "For building batch requests from Agent/MessageBag patterns",
                 "symfony/messenger": "For async result processing"
             },
@@ -7722,7 +7723,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/ai-batch-bundle/issues",
-                "source": "https://github.com/survos/ai-batch-bundle/tree/2.45.71"
+                "source": "https://github.com/survos/ai-batch-bundle/tree/2.46.12"
             },
             "funding": [
                 {
@@ -7730,8 +7731,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-20T12:56:57+00:00",
-            "published-time": "2026-11-20T12:57:03+00:00"
+            "time": "2026-11-30T22:18:16+00:00",
+            "published-time": "2026-11-30T22:18:48+00:00"
         },
         {
             "name": "survos/ai-chat-bundle",
@@ -7812,16 +7813,16 @@
         },
         {
             "name": "survos/ai-embed-bundle",
-            "version": "2.46.1",
+            "version": "2.46.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/ai-embed-bundle.git",
-                "reference": "219a4130d2f531f46ef8ee4dca8eab75121b42a0"
+                "reference": "dd3a01aee629f2cba249a80f6bac2d2c6a2c3f3a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/ai-embed-bundle/zipball/219a4130d2f531f46ef8ee4dca8eab75121b42a0",
-                "reference": "219a4130d2f531f46ef8ee4dca8eab75121b42a0",
+                "url": "https://api.github.com/repos/survos/ai-embed-bundle/zipball/dd3a01aee629f2cba249a80f6bac2d2c6a2c3f3a",
+                "reference": "dd3a01aee629f2cba249a80f6bac2d2c6a2c3f3a",
                 "shasum": ""
             },
             "require": {
@@ -7869,7 +7870,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/ai-embed-bundle/issues",
-                "source": "https://github.com/survos/ai-embed-bundle/tree/2.46.1"
+                "source": "https://github.com/survos/ai-embed-bundle/tree/2.46.16"
             },
             "funding": [
                 {
@@ -7877,8 +7878,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-28T15:57:43+00:00",
-            "published-time": "2026-11-28T15:57:47+00:00"
+            "time": "2026-12-03T00:33:44+00:00",
+            "published-time": "2026-12-03T00:33:49+00:00"
         },
         {
             "name": "survos/api-grid-bundle",
@@ -8211,16 +8212,16 @@
         },
         {
             "name": "survos/command-bundle",
-            "version": "2.46.0",
+            "version": "2.46.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/command-bundle.git",
-                "reference": "dcb5ca7b045bee8ed5ad0a8e1519c739059556bc"
+                "reference": "d7c0cd5539b576c7128f08b225b331cdabe673fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/command-bundle/zipball/dcb5ca7b045bee8ed5ad0a8e1519c739059556bc",
-                "reference": "dcb5ca7b045bee8ed5ad0a8e1519c739059556bc",
+                "url": "https://api.github.com/repos/survos/command-bundle/zipball/d7c0cd5539b576c7128f08b225b331cdabe673fd",
+                "reference": "d7c0cd5539b576c7128f08b225b331cdabe673fd",
                 "shasum": ""
             },
             "require": {
@@ -8237,9 +8238,6 @@
                 "symfony/messenger": "^7.4||^8.1",
                 "symfony/uid": "^7.4||^8.1",
                 "twig/twig": "^3.4|^4.0"
-            },
-            "conflict": {
-                "mcp/sdk": "<0.10"
             },
             "require-dev": {
                 "mcp/sdk": "^0.10",
@@ -8283,7 +8281,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/command-bundle/issues",
-                "source": "https://github.com/survos/command-bundle/tree/2.46.0"
+                "source": "https://github.com/survos/command-bundle/tree/2.46.13"
             },
             "funding": [
                 {
@@ -8291,8 +8289,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-28T13:03:45+00:00",
-            "published-time": "2026-11-28T13:03:54+00:00"
+            "time": "2026-12-01T15:44:32+00:00",
+            "published-time": "2026-12-01T15:45:13+00:00"
         },
         {
             "name": "survos/core-bundle",
@@ -9393,16 +9391,16 @@
         },
         {
             "name": "survos/lingua-contracts",
-            "version": "2.41.9",
+            "version": "2.46.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/lingua-contracts.git",
-                "reference": "718899cac6f247dc82534dbf322518103287b91a"
+                "reference": "bcea06de1dabf58c0c71d46bee8a57c4c03b94e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/lingua-contracts/zipball/718899cac6f247dc82534dbf322518103287b91a",
-                "reference": "718899cac6f247dc82534dbf322518103287b91a",
+                "url": "https://api.github.com/repos/survos/lingua-contracts/zipball/bcea06de1dabf58c0c71d46bee8a57c4c03b94e4",
+                "reference": "bcea06de1dabf58c0c71d46bee8a57c4c03b94e4",
                 "shasum": ""
             },
             "require": {
@@ -9425,7 +9423,7 @@
             "description": "Shared DTOs and API surface (routes/headers) for Survos Lingua client/server interoperability.",
             "support": {
                 "issues": "https://github.com/survos/lingua-contracts/issues",
-                "source": "https://github.com/survos/lingua-contracts/tree/2.41.9"
+                "source": "https://github.com/survos/lingua-contracts/tree/2.46.14"
             },
             "funding": [
                 {
@@ -9433,8 +9431,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-13T13:10:09+00:00",
-            "published-time": "2026-10-13T13:46:00+00:00"
+            "time": "2026-12-02T12:55:24+00:00",
+            "published-time": "2026-12-02T12:55:30+00:00"
         },
         {
             "name": "survos/lingua-core",
@@ -9960,16 +9958,16 @@
         },
         {
             "name": "survos/tabler-bundle",
-            "version": "2.45.91",
+            "version": "2.46.17",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/tabler-bundle.git",
-                "reference": "3b3b5499b60da1dbb6ae5d5d489f906c7be08673"
+                "reference": "37a5886d50b9805ccab318effb2b60ee1563e365"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/tabler-bundle/zipball/3b3b5499b60da1dbb6ae5d5d489f906c7be08673",
-                "reference": "3b3b5499b60da1dbb6ae5d5d489f906c7be08673",
+                "url": "https://api.github.com/repos/survos/tabler-bundle/zipball/37a5886d50b9805ccab318effb2b60ee1563e365",
+                "reference": "37a5886d50b9805ccab318effb2b60ee1563e365",
                 "shasum": ""
             },
             "require": {
@@ -10053,7 +10051,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/tabler-bundle/issues",
-                "source": "https://github.com/survos/tabler-bundle/tree/2.45.91"
+                "source": "https://github.com/survos/tabler-bundle/tree/2.46.17"
             },
             "funding": [
                 {
@@ -10061,8 +10059,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-25T12:04:45+00:00",
-            "published-time": "2026-11-25T12:05:27+00:00"
+            "time": "2026-12-03T11:38:25+00:00",
+            "published-time": "2026-12-03T11:38:56+00:00"
         },
         {
             "name": "survos/tree-bundle",
@@ -19837,20 +19835,20 @@
     "packages-dev": [
         {
             "name": "chrome-php/chrome",
-            "version": "v1.16.3",
+            "version": "v1.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/chrome-php/chrome.git",
-                "reference": "3dc28d80f1660eae8cf0c983421463e3cc7bae0d"
+                "reference": "8e4f124286c6be40779bce0fd283d8b906d54f18"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/chrome-php/chrome/zipball/3dc28d80f1660eae8cf0c983421463e3cc7bae0d",
-                "reference": "3dc28d80f1660eae8cf0c983421463e3cc7bae0d",
+                "url": "https://api.github.com/repos/chrome-php/chrome/zipball/8e4f124286c6be40779bce0fd283d8b906d54f18",
+                "reference": "8e4f124286c6be40779bce0fd283d8b906d54f18",
                 "shasum": ""
             },
             "require": {
-                "chrome-php/wrench": "^1.9.3",
+                "chrome-php/wrench": "^1.10",
                 "evenement/evenement": "^3.0.1",
                 "monolog/monolog": "^1.27.1 || ^2.8 || ^3.2",
                 "php": "^7.4.15 || ^8.0.2",
@@ -19905,23 +19903,23 @@
             ],
             "support": {
                 "issues": "https://github.com/chrome-php/chrome/issues",
-                "source": "https://github.com/chrome-php/chrome/tree/v1.16.3"
+                "source": "https://github.com/chrome-php/chrome/tree/v1.17.0"
             },
-            "time": "2026-11-26T00:02:52+00:00",
-            "published-time": "2026-11-26T00:03:09+00:00"
+            "time": "2026-12-01T21:18:43+00:00",
+            "published-time": "2026-12-01T21:18:53+00:00"
         },
         {
             "name": "chrome-php/wrench",
-            "version": "v1.9.3",
+            "version": "v1.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/chrome-php/wrench.git",
-                "reference": "f926988e97642891b3d1688822c79addbbb4e857"
+                "reference": "640e366f379a263955fc37904a23f4cfa9423bc2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/chrome-php/wrench/zipball/f926988e97642891b3d1688822c79addbbb4e857",
-                "reference": "f926988e97642891b3d1688822c79addbbb4e857",
+                "url": "https://api.github.com/repos/chrome-php/wrench/zipball/640e366f379a263955fc37904a23f4cfa9423bc2",
+                "reference": "640e366f379a263955fc37904a23f4cfa9423bc2",
                 "shasum": ""
             },
             "require": {
@@ -19968,10 +19966,10 @@
             ],
             "support": {
                 "issues": "https://github.com/chrome-php/wrench/issues",
-                "source": "https://github.com/chrome-php/wrench/tree/v1.9.3"
+                "source": "https://github.com/chrome-php/wrench/tree/v1.10.0"
             },
-            "time": "2026-11-25T23:56:52+00:00",
-            "published-time": "2026-11-25T23:57:26+00:00"
+            "time": "2026-12-01T20:58:49+00:00",
+            "published-time": "2026-12-01T20:59:16+00:00"
         },
         {
             "name": "davidbadura/markdown-builder",
@@ -22773,16 +22771,16 @@
         },
         {
             "name": "survos/ai-duckdb-store",
-            "version": "2.45.9",
+            "version": "2.46.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/ai-duckdb-store.git",
-                "reference": "c04a2cc9f08626984a6a3a9719be92d47ca91be8"
+                "reference": "96d0ceee9ae6e61ccb66550e57ddaa9ab0739903"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/ai-duckdb-store/zipball/c04a2cc9f08626984a6a3a9719be92d47ca91be8",
-                "reference": "c04a2cc9f08626984a6a3a9719be92d47ca91be8",
+                "url": "https://api.github.com/repos/survos/ai-duckdb-store/zipball/96d0ceee9ae6e61ccb66550e57ddaa9ab0739903",
+                "reference": "96d0ceee9ae6e61ccb66550e57ddaa9ab0739903",
                 "shasum": ""
             },
             "require": {
@@ -22835,7 +22833,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/ai-duckdb-store/issues",
-                "source": "https://github.com/survos/ai-duckdb-store/tree/2.45.9"
+                "source": "https://github.com/survos/ai-duckdb-store/tree/2.46.16"
             },
             "funding": [
                 {
@@ -22843,8 +22841,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-30T17:06:36+00:00",
-            "published-time": "2026-10-30T17:07:25+00:00"
+            "time": "2026-12-03T00:33:43+00:00",
+            "published-time": "2026-12-03T00:33:48+00:00"
         },
         {
             "name": "survos/code-bundle",
