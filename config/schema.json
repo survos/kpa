@@ -20686,6 +20686,11 @@
                             "properties": {
                                 "issuer": {
                                     "$ref": "#/$defs/types/string_null"
+                                },
+                                "enforce_at_jwt_type": {
+                                    "$ref": "#/$defs/types/boolean",
+                                    "default": true,
+                                    "description": "Require access tokens typed \"at+jwt\" (RFC 9068). Keycloak types its access tokens \"JWT\": set false for a Keycloak authority."
                                 }
                             },
                             "additionalProperties": false
@@ -20767,6 +20772,81 @@
                             },
                             "additionalProperties": false
                         }
+                    },
+                    "oidc": {
+                        "$ref": "#/$defs/types/object_null",
+                        "properties": {
+                            "issuer": {
+                                "$ref": "#/$defs/types/scalar",
+                                "default": null,
+                                "description": "OIDC issuer URL, e.g. https://sso.example.com/realms/survos. Null: do not touch security."
+                            },
+                            "client_id": {
+                                "$ref": "#/$defs/types/scalar",
+                                "default": null
+                            },
+                            "client_secret": {
+                                "$ref": "#/$defs/types/scalar",
+                                "default": null,
+                                "description": "Sent as client_secret_basic. Null: a public client using PKCE only."
+                            },
+                            "scopes": {
+                                "$ref": "#/$defs/types/array_null",
+                                "items": {
+                                    "$ref": "#/$defs/types/scalar"
+                                },
+                                "default": [
+                                    "openid",
+                                    "email",
+                                    "profile"
+                                ]
+                            },
+                            "provider_key": {
+                                "$ref": "#/$defs/types/scalar",
+                                "default": "keycloak",
+                                "description": "Key of the OIDC subject in the user's identifiers. The subject differs per Keycloak realm."
+                            },
+                            "identifier_property": {
+                                "$ref": "#/$defs/types/scalar",
+                                "default": "email",
+                                "description": "User property OidcUserProvider looks users up by outside oidc_login (session refresh, remember-me)."
+                            },
+                            "firewall": {
+                                "$ref": "#/$defs/types/scalar",
+                                "default": "main",
+                                "description": "Existing firewall to add oidc_login to."
+                            },
+                            "refresh_access_token": {
+                                "$ref": "#/$defs/types/boolean",
+                                "default": false
+                            },
+                            "enable_end_session": {
+                                "$ref": "#/$defs/types/boolean",
+                                "default": false
+                            },
+                            "backchannel_logout": {
+                                "$ref": "#/$defs/types/boolean",
+                                "default": false
+                            }
+                        },
+                        "additionalProperties": false,
+                        "default": {
+                            "issuer": null,
+                            "client_id": null,
+                            "client_secret": null,
+                            "scopes": [
+                                "openid",
+                                "email",
+                                "profile"
+                            ],
+                            "provider_key": "keycloak",
+                            "identifier_property": "email",
+                            "firewall": "main",
+                            "refresh_access_token": false,
+                            "enable_end_session": false,
+                            "backchannel_logout": false
+                        },
+                        "description": "Browser single sign-on with Symfony 8.2's native oidc_login (Keycloak, authentik). With an issuer, the bundle adds oidc_login to \"firewall\", using OidcUserProvider; without one, nothing changes and OidcUserProvider can still be named in security.yaml."
                     },
                     "login_route": {
                         "$ref": "#/$defs/types/scalar",

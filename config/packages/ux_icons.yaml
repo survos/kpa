@@ -14,11 +14,8 @@ ux_icons:
     Video: mdi:youtube
     'layout-grid': tabler:list
 
-  default_icon_attributes:
-#    width: 30px
-    fill: red
-    width: 16px
-    height: 16px
+  # Tabler's .icon class sizes and colors icons; no default size or fill here.
+  default_icon_attributes: []
 
 #    fill:                currentColor
 

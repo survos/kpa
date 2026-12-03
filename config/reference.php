@@ -2225,6 +2225,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     locale_prefix?: bool|Param, // Prepend {_locale} (constrained to kernel.enabled_locales) to this bundle's route prefix, e.g. /{_locale}/f instead of /f -- for bundles whose routes are meant to be shared/bookmarked, so the URL itself carries the locale instead of a query param. // Default: false
  *     authorities?: array<string, array{ // Default: []
  *         issuer?: string|Param,
+ *         enforce_at_jwt_type?: bool|Param, // Require access tokens typed "at+jwt" (RFC 9068). Keycloak types its access tokens "JWT": set false for a Keycloak authority. // Default: true
  *     }>,
  *     resources?: array<string, array{ // Default: []
  *         enabled?: bool|Param, // Default: true
@@ -2243,6 +2244,18 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         redirect_params?: list<scalar|Param|null>,
  *         use_state?: bool|Param|null, // Default: null
  *     }>,
+ *     oidc?: array{ // Browser single sign-on with Symfony 8.2's native oidc_login (Keycloak, authentik). With an issuer, the bundle adds oidc_login to "firewall", using OidcUserProvider; without one, nothing changes and OidcUserProvider can still be named in security.yaml.
+ *         issuer?: scalar|Param|null, // OIDC issuer URL, e.g. https://sso.example.com/realms/survos. Null: do not touch security. // Default: null
+ *         client_id?: scalar|Param|null, // Default: null
+ *         client_secret?: scalar|Param|null, // Sent as client_secret_basic. Null: a public client using PKCE only. // Default: null
+ *         scopes?: list<scalar|Param|null>,
+ *         provider_key?: scalar|Param|null, // Key of the OIDC subject in the user's identifiers. The subject differs per Keycloak realm. // Default: "keycloak"
+ *         identifier_property?: scalar|Param|null, // User property OidcUserProvider looks users up by outside oidc_login (session refresh, remember-me). // Default: "email"
+ *         firewall?: scalar|Param|null, // Existing firewall to add oidc_login to. // Default: "main"
+ *         refresh_access_token?: bool|Param, // Default: false
+ *         enable_end_session?: bool|Param, // Default: false
+ *         backchannel_logout?: bool|Param, // Default: false
+ *     },
  *     login_route?: scalar|Param|null, // Default: "app_login"
  *     new_user_redirect_route?: scalar|Param|null, // Default: "oauth_profile"
  *     production_url_base?: scalar|Param|null, // Default: null

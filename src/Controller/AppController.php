@@ -41,10 +41,26 @@ class AppController extends AbstractController
     #[Route(path: '/', name: 'app_homepage', methods: ['GET'])]
     public function homepage(): Response
     {
-        $stats = $this->em->getConnection()->fetchAssociative(
-            "SELECT COUNT(*) AS songs, COUNT(*) FILTER (WHERE NULLIF(TRIM(lyrics), '') IS NOT NULL) AS lyrics FROM song"
+        $connection = $this->em->getConnection();
+        $stats = $connection->fetchAssociative(
+            "SELECT COUNT(*) AS songs,
+                    COUNT(*) FILTER (WHERE NULLIF(TRIM(lyrics), '') IS NOT NULL) AS lyrics,
+                    COUNT(DISTINCT NULLIF(TRIM(school), '')) AS schools,
+                    MIN(year) AS first_year, MAX(year) AS last_year
+             FROM song"
         );
-        return $this->render('app/homepage.html.twig', ['stats' => $stats]);
+        // A few recent songs that have lyrics, shuffled so the front page changes between visits.
+        $featured = $connection->fetchAllAssociative(
+            // Lyrics are ChordPro: drop {directives} and [section] markers before taking an excerpt.
+            "SELECT id, title, school, year,
+                    LEFT(TRIM(REGEXP_REPLACE(REPLACE(REGEXP_REPLACE(lyrics, '\\{[^}]*\\}|\\[[^\\]]*\\]', ' ', 'g'), '&amp;', '&'), '\\s+', ' ', 'g')), 140) AS excerpt
+             FROM song
+             WHERE NULLIF(TRIM(lyrics), '') IS NOT NULL AND year IS NOT NULL
+             ORDER BY year DESC, RANDOM()
+             LIMIT 6"
+        );
+
+        return $this->render('app/homepage.html.twig', ['stats' => $stats, 'featured' => $featured]);
     }
 
     private function loadBestFriendsLyrics($songs)
