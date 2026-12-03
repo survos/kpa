@@ -283,16 +283,16 @@
         },
         {
             "name": "aws/aws-sdk-php",
-            "version": "3.408.1",
+            "version": "3.411.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aws/aws-sdk-php.git",
-                "reference": "3376270d16bcaa5dd9eaddb9bd72929e6d2040ce"
+                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/3376270d16bcaa5dd9eaddb9bd72929e6d2040ce",
-                "reference": "3376270d16bcaa5dd9eaddb9bd72929e6d2040ce",
+                "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
+                "reference": "78e62e72b3863f6fde996d63a21c6c8aa3e405ba",
                 "shasum": ""
             },
             "require": {
@@ -374,10 +374,10 @@
             "support": {
                 "forum": "https://github.com/aws/aws-sdk-php/discussions",
                 "issues": "https://github.com/aws/aws-sdk-php/issues",
-                "source": "https://github.com/aws/aws-sdk-php/tree/3.408.1"
+                "source": "https://github.com/aws/aws-sdk-php/tree/3.411.1"
             },
-            "time": "2026-11-27T19:06:34+00:00",
-            "published-time": "2026-11-27T19:14:10+00:00"
+            "time": "2026-12-02T16:21:07+00:00",
+            "published-time": "2026-12-02T16:28:45+00:00"
         },
         {
             "name": "behat/mink",
@@ -3678,16 +3678,16 @@
         },
         {
             "name": "league/csv",
-            "version": "9.30.0",
+            "version": "9.30.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/csv.git",
-                "reference": "710d3c7db4a50691951b0465a10c552e08a56c07"
+                "reference": "1f06e189bb56e5b5ab86b52b5d484ade97b64797"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/csv/zipball/710d3c7db4a50691951b0465a10c552e08a56c07",
-                "reference": "710d3c7db4a50691951b0465a10c552e08a56c07",
+                "url": "https://api.github.com/repos/thephpleague/csv/zipball/1f06e189bb56e5b5ab86b52b5d484ade97b64797",
+                "reference": "1f06e189bb56e5b5ab86b52b5d484ade97b64797",
                 "shasum": ""
             },
             "require": {
@@ -3769,8 +3769,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T06:50:41+00:00",
-            "published-time": "2026-11-26T06:54:18+00:00"
+            "time": "2026-11-30T21:07:12+00:00",
+            "published-time": "2026-11-30T21:10:34+00:00"
         },
         {
             "name": "league/flysystem",
@@ -4802,16 +4802,16 @@
         },
         {
             "name": "mtdowling/jmespath.php",
-            "version": "2.10.0",
+            "version": "2.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jmespath/jmespath.php.git",
-                "reference": "3fec5e616a35a06a65bc3c0b97aa6f384c218814"
+                "reference": "eba15fffa2c76e272a41428548a0166d3075c35a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jmespath/jmespath.php/zipball/3fec5e616a35a06a65bc3c0b97aa6f384c218814",
-                "reference": "3fec5e616a35a06a65bc3c0b97aa6f384c218814",
+                "url": "https://api.github.com/repos/jmespath/jmespath.php/zipball/eba15fffa2c76e272a41428548a0166d3075c35a",
+                "reference": "eba15fffa2c76e272a41428548a0166d3075c35a",
                 "shasum": ""
             },
             "require": {
@@ -4857,10 +4857,10 @@
             ],
             "support": {
                 "issues": "https://github.com/jmespath/jmespath.php/issues",
-                "source": "https://github.com/jmespath/jmespath.php/tree/2.10.0"
+                "source": "https://github.com/jmespath/jmespath.php/tree/2.11.0"
             },
-            "time": "2026-11-17T14:51:12+00:00",
-            "published-time": "2026-11-17T14:51:38+00:00"
+            "time": "2026-11-29T17:35:02+00:00",
+            "published-time": "2026-11-29T17:35:27+00:00"
         },
         {
             "name": "nelmio/cors-bundle",
@@ -7233,16 +7233,16 @@
         },
         {
             "name": "sentry/sentry",
-            "version": "4.38.0",
+            "version": "4.39.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/getsentry/sentry-php.git",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5"
+                "reference": "a20fd258d650e302d1e16d6122cc0718e82354f4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/getsentry/sentry-php/zipball/9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
+                "url": "https://api.github.com/repos/getsentry/sentry-php/zipball/a20fd258d650e302d1e16d6122cc0718e82354f4",
+                "reference": "a20fd258d650e302d1e16d6122cc0718e82354f4",
                 "shasum": ""
             },
             "require": {
@@ -7314,7 +7314,7 @@
             ],
             "support": {
                 "issues": "https://github.com/getsentry/sentry-php/issues",
-                "source": "https://github.com/getsentry/sentry-php/tree/4.38.0"
+                "source": "https://github.com/getsentry/sentry-php/tree/4.39.0"
             },
             "funding": [
                 {
@@ -7326,8 +7326,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-19T10:49:48+00:00",
-            "published-time": "2026-11-19T11:52:05+00:00"
+            "time": "2026-12-01T15:52:55+00:00",
+            "published-time": "2026-12-01T16:25:22+00:00"
         },
         {
             "name": "sentry/sentry-symfony",
@@ -8229,16 +8229,16 @@
         },
         {
             "name": "survos/auth-bundle",
-            "version": "2.45.85",
+            "version": "2.47.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/auth-bundle.git",
-                "reference": "b6101a4c4889cdbbcf5c5db8a6547f1e3e92be0f"
+                "reference": "ee769488bcf2190e88d61ed49b3e2acb6da0d5a5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/auth-bundle/zipball/b6101a4c4889cdbbcf5c5db8a6547f1e3e92be0f",
-                "reference": "b6101a4c4889cdbbcf5c5db8a6547f1e3e92be0f",
+                "url": "https://api.github.com/repos/survos/auth-bundle/zipball/ee769488bcf2190e88d61ed49b3e2acb6da0d5a5",
+                "reference": "ee769488bcf2190e88d61ed49b3e2acb6da0d5a5",
                 "shasum": ""
             },
             "require": {
@@ -8261,11 +8261,12 @@
             "require-dev": {
                 "doctrine/doctrine-bundle": "^3.4",
                 "phpstan/phpstan": "^2.0",
-                "stevenmaguire/oauth2-dropbox": "^3.1"
+                "stevenmaguire/oauth2-dropbox": "^3.1",
+                "web-token/jwt-library": "^4.0"
             },
             "suggest": {
                 "symfony/http-client": "Required for resource issuer discovery",
-                "web-token/jwt-library": "^4.0, required when enabling resources"
+                "web-token/jwt-library": "^4.0, required when enabling survos_auth.oidc or survos_auth.resources"
             },
             "type": "symfony-bundle",
             "extra": {
@@ -8296,7 +8297,7 @@
             "description": "Helper commands and classes for symfony security",
             "support": {
                 "issues": "https://github.com/survos/auth-bundle/issues",
-                "source": "https://github.com/survos/auth-bundle/tree/2.45.85"
+                "source": "https://github.com/survos/auth-bundle/tree/2.47.0"
             },
             "funding": [
                 {
@@ -8304,8 +8305,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-22T14:07:12+00:00",
-            "published-time": "2026-11-22T14:07:21+00:00"
+            "time": "2026-12-03T13:28:02+00:00",
+            "published-time": "2026-12-03T13:28:13+00:00"
         },
         {
             "name": "survos/ciine-bundle",
@@ -10236,16 +10237,16 @@
         },
         {
             "name": "survos/tree-bundle",
-            "version": "2.45.49",
+            "version": "2.47.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/tree-bundle.git",
-                "reference": "c12759c2ae1d7523e56f9bc7234e72b4d2bdad59"
+                "reference": "2ea7ecda0a8bf6b43f84c2e3b32804a0af168d04"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/tree-bundle/zipball/c12759c2ae1d7523e56f9bc7234e72b4d2bdad59",
-                "reference": "c12759c2ae1d7523e56f9bc7234e72b4d2bdad59",
+                "url": "https://api.github.com/repos/survos/tree-bundle/zipball/2ea7ecda0a8bf6b43f84c2e3b32804a0af168d04",
+                "reference": "2ea7ecda0a8bf6b43f84c2e3b32804a0af168d04",
                 "shasum": ""
             },
             "require": {
@@ -10263,7 +10264,6 @@
                 "symfony/stimulus-bundle": "^3",
                 "symfony/ux-router": "^3.6",
                 "symfony/ux-twig-component": "^3",
-                "tacman/twig-tree-tag": "^3.0.1",
                 "twig/twig": "^3.4|^4.0"
             },
             "conflict": {
@@ -10310,7 +10310,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/tree-bundle/issues",
-                "source": "https://github.com/survos/tree-bundle/tree/2.45.49"
+                "source": "https://github.com/survos/tree-bundle/tree/2.47.0"
             },
             "funding": [
                 {
@@ -10318,8 +10318,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-15T12:45:09+00:00",
-            "published-time": "2026-11-15T12:45:59+00:00"
+            "time": "2026-12-03T13:27:37+00:00",
+            "published-time": "2026-12-03T13:28:11+00:00"
         },
         {
             "name": "survos/tui-extras-bundle",
@@ -18964,60 +18964,6 @@
             "published-time": "2025-12-02T14:33:51+00:00"
         },
         {
-            "name": "tacman/twig-tree-tag",
-            "version": "3.2.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/tacman/twig-tree-tag.git",
-                "reference": "c3d3f6b290879d758adf6d95550951517633caf0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/tacman/twig-tree-tag/zipball/c3d3f6b290879d758adf6d95550951517633caf0",
-                "reference": "c3d3f6b290879d758adf6d95550951517633caf0",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^8.1",
-                "twig/twig": "^3|^4"
-            },
-            "require-dev": {
-                "phpstan/phpstan": "^1.11.7",
-                "rector/rector": "^1.2"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "JordanLev\\TwigTreeTag\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Alain Tiemblo",
-                    "email": "alain@fuz.org"
-                },
-                {
-                    "name": "Jordan Lev",
-                    "email": "github@jordanlev.com"
-                },
-                {
-                    "name": "Tac Tacelosky",
-                    "email": "tacman@gmail.com"
-                }
-            ],
-            "description": "A Twig extension for succinctly traversing nested lists (e.g. navigation menus), supporting Twig 3",
-            "homepage": "https://github.com/tacman/twig-tree-tag",
-            "support": {
-                "source": "https://github.com/tacman/twig-tree-tag/tree/3.2.0"
-            },
-            "time": "2026-02-22T16:08:03+00:00",
-            "published-time": "2026-02-22T16:08:58+00:00"
-        },
-        {
             "name": "tempest/highlight",
             "version": "2.30.0",
             "source": {
@@ -21368,16 +21314,16 @@
         },
         {
             "name": "phpmetrics/phpmetrics",
-            "version": "v2.11.0",
+            "version": "v2.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpmetrics/PhpMetrics.git",
-                "reference": "55c5e23b34afb8fa9b6c6ea95cbd59b710160235"
+                "reference": "9eed8bdb644963283d7015ce1adab728524138fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpmetrics/PhpMetrics/zipball/55c5e23b34afb8fa9b6c6ea95cbd59b710160235",
-                "reference": "55c5e23b34afb8fa9b6c6ea95cbd59b710160235",
+                "url": "https://api.github.com/repos/phpmetrics/PhpMetrics/zipball/9eed8bdb644963283d7015ce1adab728524138fb",
+                "reference": "9eed8bdb644963283d7015ce1adab728524138fb",
                 "shasum": ""
             },
             "require": {
@@ -21426,7 +21372,7 @@
             ],
             "support": {
                 "issues": "https://github.com/PhpMetrics/PhpMetrics/issues",
-                "source": "https://github.com/phpmetrics/PhpMetrics/tree/v2.11.0"
+                "source": "https://github.com/phpmetrics/PhpMetrics/tree/v2.12.0"
             },
             "funding": [
                 {
@@ -21434,8 +21380,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-09T06:58:42+00:00",
-            "published-time": "2026-08-09T06:58:57+00:00"
+            "time": "2026-12-01T08:34:53+00:00",
+            "published-time": "2026-12-01T08:35:14+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
@@ -23163,21 +23109,20 @@
         },
         {
             "name": "survos/ai-duckdb-store",
-            "version": "2.46.16",
+            "version": "2.46.18",
             "source": {
                 "type": "git",
                 "url": "https://github.com/survos/ai-duckdb-store.git",
-                "reference": "96d0ceee9ae6e61ccb66550e57ddaa9ab0739903"
+                "reference": "accafd5a9693bf6a00691c16a63a24ccd43a8c63"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/survos/ai-duckdb-store/zipball/96d0ceee9ae6e61ccb66550e57ddaa9ab0739903",
-                "reference": "96d0ceee9ae6e61ccb66550e57ddaa9ab0739903",
+                "url": "https://api.github.com/repos/survos/ai-duckdb-store/zipball/accafd5a9693bf6a00691c16a63a24ccd43a8c63",
+                "reference": "accafd5a9693bf6a00691c16a63a24ccd43a8c63",
                 "shasum": ""
             },
             "require": {
                 "ext-pdo": "*",
-                "ext-pdo_duckdb": "*",
                 "php": "^8.5",
                 "symfony/ai-platform": "^1.0@beta",
                 "symfony/ai-store": "^1.0@beta"
@@ -23186,6 +23131,9 @@
                 "phpstan/phpstan": "^2.1",
                 "phpstan/phpstan-phpunit": "^2.0",
                 "phpunit/phpunit": "^11.5.53"
+            },
+            "suggest": {
+                "ext-pdo_duckdb": "Required at runtime: the store needs a native PDO DuckDB connection."
             },
             "type": "library",
             "autoload": {
@@ -23225,7 +23173,7 @@
             ],
             "support": {
                 "issues": "https://github.com/survos/ai-duckdb-store/issues",
-                "source": "https://github.com/survos/ai-duckdb-store/tree/2.46.16"
+                "source": "https://github.com/survos/ai-duckdb-store/tree/2.46.18"
             },
             "funding": [
                 {
@@ -23233,8 +23181,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-03T00:33:43+00:00",
-            "published-time": "2026-12-03T00:33:48+00:00"
+            "time": "2026-12-03T12:10:40+00:00",
+            "published-time": "2026-12-03T12:10:45+00:00"
         },
         {
             "name": "survos/code-bundle",
