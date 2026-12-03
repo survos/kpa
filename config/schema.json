@@ -20776,19 +20776,25 @@
                     "oidc": {
                         "$ref": "#/$defs/types/object_null",
                         "properties": {
+                            "enabled": {
+                                "$ref": "#/$defs/types/boolean",
+                                "default": false,
+                                "description": "Add oidc_login to the firewall. Setting an issuer enables it too."
+                            },
                             "issuer": {
                                 "$ref": "#/$defs/types/scalar",
                                 "default": null,
-                                "description": "OIDC issuer URL, e.g. https://sso.example.com/realms/survos. Null: do not touch security."
+                                "description": "OIDC issuer URL, e.g. https://auth.survos.com/application/o/<slug>/. Null: the survos-dev client in dev/test, %env(OIDC_ISSUER)% elsewhere."
                             },
                             "client_id": {
                                 "$ref": "#/$defs/types/scalar",
-                                "default": null
+                                "default": null,
+                                "description": "Null: survos-dev in dev/test, %env(OIDC_CLIENT_ID)% elsewhere."
                             },
                             "client_secret": {
                                 "$ref": "#/$defs/types/scalar",
                                 "default": null,
-                                "description": "Sent as client_secret_basic. Null: a public client using PKCE only."
+                                "description": "Sent as client_secret_basic. Null with an explicit client_id: a public client using PKCE only. Null without one: %env(OIDC_CLIENT_SECRET)% outside dev/test."
                             },
                             "scopes": {
                                 "$ref": "#/$defs/types/array_null",
@@ -20803,8 +20809,8 @@
                             },
                             "provider_key": {
                                 "$ref": "#/$defs/types/scalar",
-                                "default": "keycloak",
-                                "description": "Key of the OIDC subject in the user's identifiers. The subject differs per Keycloak realm."
+                                "default": "authentik",
+                                "description": "Key of the OIDC subject in the user's identifiers, e.g. \"authentik\" or \"keycloak\"."
                             },
                             "identifier_property": {
                                 "$ref": "#/$defs/types/scalar",
@@ -20831,6 +20837,7 @@
                         },
                         "additionalProperties": false,
                         "default": {
+                            "enabled": false,
                             "issuer": null,
                             "client_id": null,
                             "client_secret": null,
@@ -20839,14 +20846,14 @@
                                 "email",
                                 "profile"
                             ],
-                            "provider_key": "keycloak",
+                            "provider_key": "authentik",
                             "identifier_property": "email",
                             "firewall": "main",
                             "refresh_access_token": false,
                             "enable_end_session": false,
                             "backchannel_logout": false
                         },
-                        "description": "Browser single sign-on with Symfony 8.2's native oidc_login (Keycloak, authentik). With an issuer, the bundle adds oidc_login to \"firewall\", using OidcUserProvider; without one, nothing changes and OidcUserProvider can still be named in security.yaml."
+                        "description": "Browser single sign-on with Symfony 8.2's native oidc_login (Authentik at auth.survos.com; Keycloak works too). When enabled, the bundle adds oidc_login to \"firewall\", using OidcUserProvider. Without issuer and client_id it uses the shared survos-dev client in the dev and test environments, and %env(OIDC_ISSUER)%, %env(OIDC_CLIENT_ID)%, %env(OIDC_CLIENT_SECRET)% everywhere else: production never falls back to the dev client."
                     },
                     "login_route": {
                         "$ref": "#/$defs/types/scalar",

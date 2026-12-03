@@ -28,7 +28,7 @@ class User implements UserInterface, PasswordAuthenticatedUserInterface, \String
     #[ORM\Column(type: 'json')]
     private array $roles = [];
     #[ORM\Column(type: 'string')]
-    private ?string $password = null; // the hashed password
+    private string $password = ''; // the hashed password; '' for users who only sign in through SSO
     public function getId(): ?int
     {
         return $this->id;

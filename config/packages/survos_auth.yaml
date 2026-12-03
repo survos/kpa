@@ -1,2 +1,10 @@
 survos_auth:
   #  auth_menu: true
+  # SSO through our authentik at auth.survos.com (repo survos-sites/authentik). The
+  # bundle adds Symfony 8.2's oidc_login to the `main` firewall beside the email login:
+  # /oidc/start -> authentik -> /oidc/callback. Users are found by their authentik
+  # subject (identifiers.authentik), linked by verified email, or created on first login.
+  # dev/test: the shared public `survos-dev` client, no settings needed.
+  # prod: the `kpa` client (blueprints/kpa.yaml) from OIDC_ISSUER, OIDC_CLIENT_ID, OIDC_CLIENT_SECRET.
+  oidc:
+    enabled: true

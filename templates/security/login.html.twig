@@ -15,6 +15,10 @@
     {% endif %}
 
     <h1 class="h3 mb-3 font-weight-normal">Please sign in</h1>
+    <p>
+        <a class="btn btn-outline-primary" href="{{ path('_oidc_login_start_main') }}">Log in with your Museado / Survos account</a>
+    </p>
+    <p class="text-muted">or with your email and password:</p>
     <label for="inputEmail">Email</label>
     <input type="email" value="{{ last_username }}" name="email" id="inputEmail" class="form-control" autocomplete="email" required autofocus>
     <label for="inputPassword">Password</label>

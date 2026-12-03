@@ -109,6 +109,7 @@
         "twig/extra-bundle": "^3.24.0",
         "twig/intl-extra": "^3.26",
         "twig/twig": "^3.24",
+        "web-token/jwt-library": "^4.3",
         "zenstruck/class-metadata": "^1.1.1"
     },
     "require-dev": {

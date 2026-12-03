@@ -2244,12 +2244,13 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         redirect_params?: list<scalar|Param|null>,
  *         use_state?: bool|Param|null, // Default: null
  *     }>,
- *     oidc?: array{ // Browser single sign-on with Symfony 8.2's native oidc_login (Keycloak, authentik). With an issuer, the bundle adds oidc_login to "firewall", using OidcUserProvider; without one, nothing changes and OidcUserProvider can still be named in security.yaml.
- *         issuer?: scalar|Param|null, // OIDC issuer URL, e.g. https://sso.example.com/realms/survos. Null: do not touch security. // Default: null
- *         client_id?: scalar|Param|null, // Default: null
- *         client_secret?: scalar|Param|null, // Sent as client_secret_basic. Null: a public client using PKCE only. // Default: null
+ *     oidc?: array{ // Browser single sign-on with Symfony 8.2's native oidc_login (Authentik at auth.survos.com; Keycloak works too). When enabled, the bundle adds oidc_login to "firewall", using OidcUserProvider. Without issuer and client_id it uses the shared survos-dev client in the dev and test environments, and %env(OIDC_ISSUER)%, %env(OIDC_CLIENT_ID)%, %env(OIDC_CLIENT_SECRET)% everywhere else: production never falls back to the dev client.
+ *         enabled?: bool|Param, // Add oidc_login to the firewall. Setting an issuer enables it too. // Default: false
+ *         issuer?: scalar|Param|null, // OIDC issuer URL, e.g. https://auth.survos.com/application/o/<slug>/. Null: the survos-dev client in dev/test, %env(OIDC_ISSUER)% elsewhere. // Default: null
+ *         client_id?: scalar|Param|null, // Null: survos-dev in dev/test, %env(OIDC_CLIENT_ID)% elsewhere. // Default: null
+ *         client_secret?: scalar|Param|null, // Sent as client_secret_basic. Null with an explicit client_id: a public client using PKCE only. Null without one: %env(OIDC_CLIENT_SECRET)% outside dev/test. // Default: null
  *         scopes?: list<scalar|Param|null>,
- *         provider_key?: scalar|Param|null, // Key of the OIDC subject in the user's identifiers. The subject differs per Keycloak realm. // Default: "keycloak"
+ *         provider_key?: scalar|Param|null, // Key of the OIDC subject in the user's identifiers, e.g. "authentik" or "keycloak". // Default: "authentik"
  *         identifier_property?: scalar|Param|null, // User property OidcUserProvider looks users up by outside oidc_login (session refresh, remember-me). // Default: "email"
  *         firewall?: scalar|Param|null, // Existing firewall to add oidc_login to. // Default: "main"
  *         refresh_access_token?: bool|Param, // Default: false

@@ -15,6 +15,9 @@ security:
             pattern: ^/(_(profiler|wdt)|css|images|js)/
             security: false
         main:
+            # oidc_login (added by survos_auth.oidc) brings its own provider, survos_oidc;
+            # with two providers the firewall must name the one for sessions.
+            provider: app_user_provider
             logout:
                 path: app_logout
             entry_point: App\Security\AppEmailAuthenticator # Survos\AuthBundle\Security\Authenticator
