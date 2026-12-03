@@ -6,42 +6,77 @@
 {% block body %}
 <div class="row justify-content-center">
     <div class="col-lg-9">
-        {% for turn in turns %}
-            <div class="card mb-3" {% if loop.last %}id="latest"{% endif %}>
-                <div class="card-header bg-light"><strong>{{ turn.question }}</strong></div>
-                <div class="card-body {{ turn.failed|default(false) ? 'text-danger' }}">
-                    {{ turn.html|raw }}
-                    {% if turn.tools|length %}
-                        <details class="small text-muted mt-2">
-                            <summary>Looked up {{ turn.tools|length }} time{{ turn.tools|length == 1 ? '' : 's' }}</summary>
-                            <ul class="mb-0">
-                                {% for call in turn.tools %}
-                                    <li><code>{{ call.name }}</code> {{ call.arguments|json_encode }}{% if call.results is not null %} → {{ call.results }} result{{ call.results == 1 ? '' : 's' }}{% endif %}{% if call.failed %} (failed){% endif %}</li>
-                                {% endfor %}
-                            </ul>
-                        </details>
-                    {% endif %}
+        <div class="chat mb-4">
+            <div class="chat-bubbles">
+                {# Opening line from the assistant, as on the first visit #}
+                <div class="chat-item">
+                    <div class="row align-items-end">
+                        <div class="col-auto"><span class="avatar avatar-sm bg-primary text-primary-fg">{{ ux_icon('tabler:music', {class: 'icon'}) }}</span></div>
+                        <div class="col col-lg-9">
+                            <div class="chat-bubble">
+                                <div class="chat-bubble-body">
+                                    <p class="mb-1">Hi{% if app.user %} {{ app.user.userIdentifier|split('@')|first }}{% endif %}, I'm the Kid Pan Alley catalog assistant. What song, theme or school are you curious about?</p>
+                                    {% if not turns %}
+                                        <p class="text-secondary mb-0">For example: <em>Which songs are about grandparents?</em>,
+                                            <em>What did Grymes write in 2024?</em>, <em>Find a song about the ocean that has a recording.</em></p>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        {% else %}
-            <p class="text-muted">Ask about themes, schools, lyrics or recordings. For example:
-                <em>Which songs are about grandparents?</em>, <em>What did Grymes write in 2024?</em>,
-                <em>Find a song about the ocean that has a recording.</em></p>
-        {% endfor %}
 
-        <form method="post" action="{{ path('ask_post') }}" class="card card-body mb-3"
-              onsubmit="this.querySelector('button[type=submit]').disabled = true; this.querySelector('button[type=submit]').textContent = 'Looking it up…';">
-            <label class="form-label" for="question">Your question</label>
-            <textarea class="form-control mb-2" id="question" name="question" rows="2" maxlength="1000" required autofocus></textarea>
-            <div class="d-flex gap-2">
-                <button type="submit" class="btn btn-primary">Ask</button>
+                {% for turn in turns %}
+                    <div class="chat-item">
+                        <div class="row align-items-end justify-content-end">
+                            <div class="col col-lg-7">
+                                <div class="chat-bubble chat-bubble-me"><div class="chat-bubble-body"><p class="mb-0">{{ turn.question }}</p></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-item" {% if loop.last %}id="latest"{% endif %}>
+                        <div class="row align-items-end">
+                            <div class="col-auto"><span class="avatar avatar-sm bg-primary text-primary-fg">{{ ux_icon('tabler:music', {class: 'icon'}) }}</span></div>
+                            <div class="col col-lg-9">
+                                <div class="chat-bubble">
+                                    <div class="chat-bubble-body {{ turn.failed|default(false) ? 'text-danger' }}">
+                                        {% if turn.tools|length %}
+                                            <details class="small text-secondary mb-2">
+                                                <summary>Looked up {{ turn.tools|length }} time{{ turn.tools|length == 1 ? '' : 's' }}</summary>
+                                                <ul class="mb-0">
+                                                    {% for call in turn.tools %}
+                                                        <li><code>{{ call.name }}</code> {{ call.arguments|json_encode }}{% if call.results is not null %} → {{ call.results }} result{{ call.results == 1 ? '' : 's' }}{% endif %}{% if call.failed %} (failed){% endif %}</li>
+                                                    {% endfor %}
+                                                </ul>
+                                            </details>
+                                        {% endif %}
+                                        {{ turn.html|raw }}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <form method="post" action="{{ path('ask_post') }}" class="card card-body mb-3 rounded-4"
+              onsubmit="const b=this.querySelector('button[type=submit]'); b.disabled=true; b.textContent='Looking it up…';">
+            <div class="d-flex align-items-center gap-2">
+                <textarea class="form-control form-control-flush fs-3" id="question" name="question" rows="1" maxlength="1000"
+                          required autofocus placeholder="{{ turns ? 'Write your answer or a follow-up…' : 'Ask about a song, theme or school…' }}"
+                          aria-label="Your question"
+                          onkeydown="if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); this.form.requestSubmit(); }"></textarea>
+                <button type="submit" class="btn btn-dark rounded-pill px-4">Ask</button>
             </div>
         </form>
-        {% if turns|length %}
-            <form method="post" action="{{ path('ask_reset') }}"><button class="btn btn-link btn-sm px-0">Start a new conversation</button></form>
-        {% endif %}
-        <p class="small text-muted">Answers come from the catalog through the same tools as the MCP server.
-            <a href="{{ path('survos_ai_chat_connect') }}">Connect your own assistant ↗</a></p>
+        <div class="d-flex justify-content-between align-items-center">
+            {% if turns|length %}
+                <form method="post" action="{{ path('ask_reset') }}"><button class="btn btn-link btn-sm px-0">Start a new conversation</button></form>
+            {% else %}<span></span>{% endif %}
+            <p class="small text-secondary mb-0">Answers come from the catalog through the same tools as the MCP server.
+                <a href="{{ path('survos_ai_chat_connect') }}">Connect your own assistant ↗</a></p>
+        </div>
     </div>
 </div>
 {% endblock %}

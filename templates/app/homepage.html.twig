@@ -52,6 +52,27 @@
         </div>
     </div>
 
+    {# Ask the catalog: one line in, the conversation continues on /ask #}
+    <div class="card mb-4 border-0 bg-transparent">
+        <div class="card-body px-0">
+            <h2 class="h1 fw-bold mb-2">Ask about any song.</h2>
+            <p class="fs-3 text-secondary mb-3">Our catalog assistant reads the lyrics, schools and recordings for you.</p>
+            <form method="post" action="{{ path('ask_post') }}"
+                  onsubmit="const b=this.querySelector('button'); b.disabled=true; b.lastChild.textContent=' Thinking…';">
+                <input type="hidden" name="new" value="1">
+                <div class="rounded-pill p-1 shadow-sm" style="background: linear-gradient(90deg, var(--tblr-primary), var(--tblr-purple), var(--tblr-primary));">
+                    <div class="d-flex align-items-center bg-white rounded-pill ps-4 pe-1 py-1">
+                        <input type="text" name="question" maxlength="1000" required
+                               class="form-control form-control-flush fs-3 py-2"
+                               placeholder="Describe the song you're looking for…" aria-label="Ask the catalog">
+                        <button type="submit" class="btn btn-dark btn-lg rounded-pill px-4 text-nowrap">
+                            {{ ux_icon('tabler:sparkles', {class: 'icon me-1'}) }} Ask the archive</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
     {# At a glance #}
     <div class="row row-cards mb-2">
         {% set tiles = [

@@ -47,6 +47,10 @@ final class AskController extends AbstractController
     public function ask(Request $request): RedirectResponse
     {
         $question = trim(mb_substr((string) $request->request->get('question', ''), 0, self::MAX_QUESTION));
+        // A question asked from the home page starts a fresh conversation.
+        if ($request->request->getBoolean('new')) {
+            $request->getSession()->remove(self::CONVERSATION);
+        }
         if ('' !== $question) {
             $id = $this->conversation($request);
             $this->answer($id, $question);

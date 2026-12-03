@@ -53,7 +53,7 @@ class AppController extends AbstractController
         $featured = $connection->fetchAllAssociative(
             // Lyrics are ChordPro: drop {directives} and [section] markers before taking an excerpt.
             "SELECT id, title, school, year,
-                    LEFT(TRIM(REGEXP_REPLACE(REPLACE(REGEXP_REPLACE(lyrics, '\\{[^}]*\\}|\\[[^\\]]*\\]', ' ', 'g'), '&amp;', '&'), '\\s+', ' ', 'g')), 140) AS excerpt
+                    LEFT(TRIM(REGEXP_REPLACE(REPLACE(REPLACE(REGEXP_REPLACE(lyrics, '\\{[^}]*\\}|\\[[^\\]]*\\]', ' ', 'g'), '&amp;', '&'), '&#039;', ''''), '\\s+', ' ', 'g')), 140) AS excerpt
              FROM song
              WHERE NULLIF(TRIM(lyrics), '') IS NOT NULL AND year IS NOT NULL
              ORDER BY year DESC, RANDOM()
